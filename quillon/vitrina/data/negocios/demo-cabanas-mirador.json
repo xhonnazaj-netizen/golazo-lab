@@ -1,0 +1,27 @@
+{
+  "demo": true,
+  "nombre": "Cabañas Mirador del Itata",
+  "slug": "cabanas-mirador-del-itata",
+  "categoria": "alojamiento",
+  "lema": "Cabañas para 4 y 6 personas a 5 minutos de la Laguna Avendaño",
+  "descripcion": "Cabañas de madera con cocina equipada, quincho y estacionamiento, entre viñas y cerros. Ropa de cama incluida. Se aceptan mascotas pequeñas.",
+  "whatsapp": "demo",
+  "direccion": "Sector de ejemplo, camino a la laguna",
+  "color": "#1b6f82",
+  "destacado": true,
+  "horario": { "todos": "09:00-21:00" },
+  "horarioNota": "Atención por WhatsApp. Llegada desde las 15:00, salida hasta las 12:00.",
+  "reserva": { "minNoches": 2, "nota": "En enero y febrero, mínimo 2 noches. Se reserva con 50% por transferencia." },
+  "secciones": [
+    { "titulo": "Cabañas", "items": [
+      { "nombre": "Cabaña 4 personas", "precio": 45000, "unidad": "noche", "capacidad": 4, "detalle": "2 piezas, cocina equipada, quincho, estacionamiento" },
+      { "nombre": "Cabaña 6 personas", "precio": 60000, "unidad": "noche", "capacidad": 6, "detalle": "3 piezas, terraza con vista a las viñas" }
+    ]},
+    { "titulo": "Extras", "items": [
+      { "nombre": "Tinaja caliente", "precio": 25000, "unidad": "sesión", "detalle": "Para 4 personas, 2 horas" },
+      { "nombre": "Saco de leña", "precio": 5000 }
+    ]}
+  ],
+  "pagos": ["Transferencia", "Efectivo"],
+  "actualizado": "10 de diciembre de 2026"
+}

@@ -1,0 +1,25 @@
+{
+  "demo": true,
+  "nombre": "Viña Rincón del Itata",
+  "categoria": "campo",
+  "lema": "Viña familiar: visita, degustación y venta en la viña",
+  "descripcion": "Parras de País y Moscatel plantadas por la familia hace más de 80 años. Recorrido por la viña y la bodega, con degustación. Venta de vino solo en la viña y a mayores de 18 años.",
+  "whatsapp": "demo",
+  "direccion": "Sector de ejemplo, valle del Itata",
+  "color": "#7a1f3d",
+  "horario": { "lun-jue": "cerrado", "vie-dom": "11:00-18:00" },
+  "horarioNota": "Visitas con reserva previa por WhatsApp.",
+  "secciones": [
+    { "titulo": "Visitas", "items": [
+      { "nombre": "Recorrido y degustación de 3 vinos", "precio": 8000, "unidad": "persona" },
+      { "nombre": "Recorrido con tabla de quesos", "precio": 22000, "unidad": "2 personas" }
+    ]},
+    { "titulo": "En la viña", "nota": "Venta solo en la viña, a mayores de 18 años.", "items": [
+      { "nombre": "País 750 ml", "precio": 7000 },
+      { "nombre": "Moscatel de Alejandría 750 ml", "precio": 7000 },
+      { "nombre": "Cinsault 750 ml", "precio": 8500 }
+    ]}
+  ],
+  "pagos": ["Efectivo", "Transferencia"],
+  "actualizado": "10 de diciembre de 2026"
+}

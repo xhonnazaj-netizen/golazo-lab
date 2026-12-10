@@ -1,0 +1,19 @@
+{
+  "name": "vitrina-quillon",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vitrina: mini-sites for small businesses plus a town guide, built as static pages.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "nuevo": "node nuevo.mjs",
+    "ver": "node servir.mjs",
+    "test": "node test/run-tests.mjs"
+  },
+  "dependencies": {
+    "qrcode": "1.5.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

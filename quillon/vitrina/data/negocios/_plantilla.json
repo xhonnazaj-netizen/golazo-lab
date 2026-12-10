@@ -1,0 +1,24 @@
+{
+  "nombre": "Nombre del negocio",
+  "categoria": "comida",
+  "lema": "Una línea: qué vendes y por qué venir",
+  "descripcion": "Dos o tres frases con lo que el cliente necesita saber.",
+  "whatsapp": "+56 9 1234 5678",
+  "telefono": "",
+  "direccion": "Calle y número, o sector",
+  "mapa": "",
+  "color": "#8c1c3c",
+  "destacado": false,
+  "horario": { "lun-vie": "09:00-13:30, 15:00-19:00", "sab": "10:00-14:00", "dom": "cerrado" },
+  "horarioNota": "",
+  "secciones": [
+    { "titulo": "Productos", "items": [
+      { "nombre": "Producto", "precio": 1000, "detalle": "" }
+    ]}
+  ],
+  "pagos": ["Efectivo", "Transferencia"],
+  "instagram": "",
+  "facebook": "",
+  "fotos": [],
+  "actualizado": ""
+}

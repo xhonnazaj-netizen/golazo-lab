@@ -1,0 +1,58 @@
+{
+  "nombre": "Guía Quillón",
+  "bajada": "Dónde dormir, comer y comprar en Quillón y la Laguna Avendaño, con precios, horario y WhatsApp.",
+  "url": "",
+  "marca": "Vitrina",
+  "contacto": { "nombre": "", "whatsapp": "", "email": "" },
+  "aviso": "Guía independiente y privada. No es un sitio de la Municipalidad de Quillón ni de ningún organismo público.",
+  "planes": [
+    {
+      "nombre": "Vitrina",
+      "instalacion": 39990,
+      "mensual": 9990,
+      "para": "Para que te encuentren y te escriban.",
+      "incluye": [
+        "Tu página con fotos, precios, horario y botón de WhatsApp",
+        "Apareces en la Guía Quillón",
+        "Afiche con código QR para tu mostrador",
+        "Tu ficha de Google Maps creada o corregida",
+        "Hasta 2 cambios de precios u horario al mes"
+      ]
+    },
+    {
+      "nombre": "Vitrina con pedidos o reservas",
+      "instalacion": 69990,
+      "mensual": 14990,
+      "recomendado": true,
+      "para": "Para cabañas, picadas y almacenes que reciben pedidos o reservas.",
+      "incluye": [
+        "Todo lo del plan Vitrina",
+        "Carta con carrito: el pedido te llega por WhatsApp con el total",
+        "O formulario de reserva con noches y valor calculados",
+        "Destacado en la guía de diciembre a marzo",
+        "2 afiches QR y cambios cuando los necesites"
+      ]
+    },
+    {
+      "nombre": "Paquete digitalización",
+      "instalacion": 250000,
+      "mensual": 0,
+      "desde": true,
+      "para": "Para negocios con un fondo de Sercotec, FOSIS o municipal para digitalizarse.",
+      "incluye": [
+        "Página con pedidos o reservas y Google Maps",
+        "2 clases de 1 hora en tu negocio: WhatsApp Business, Google Maps y redes",
+        "6 meses de mantención incluidos",
+        "Cotización formal para tu postulación o rendición"
+      ]
+    }
+  ],
+  "notaPrecios": "Precios en pesos chilenos. Si pagas 12 meses por adelantado, pagas 10. Sin contrato de permanencia.",
+  "preguntas": [
+    { "p": "¿Necesito saber de computación?", "r": "No. Me mandas por WhatsApp las fotos, los precios y el horario, y yo armo y mantengo la página." },
+    { "p": "Ya tengo Facebook o Instagram. ¿Para qué quiero esto?", "r": "Sigue usándolos. La página junta en un solo enlace tus precios, horario, ubicación y WhatsApp, se abre rápido aunque haya poca señal y se ve sin tener cuenta. Pon el enlace en tu Instagram y en tu ficha de Google Maps." },
+    { "p": "¿Cómo me llegan los pedidos o reservas?", "r": "Directo a tu WhatsApp, con el detalle y el total ya escritos. No cobro comisión por venta." },
+    { "p": "¿Puedo pagarlo con un fondo de Sercotec u otro programa?", "r": "Si te ganaste un fondo de digitalización (por ejemplo el Kit Digital de Sercotec) o un fondo municipal, revisamos juntos si las bases aceptan este gasto y te hago la cotización que pidan." },
+    { "p": "¿Qué pasa si dejo de pagar?", "r": "Tu página sale de la guía. Tus fotos y textos son tuyos y te los entrego." }
+  ]
+}

@@ -1,0 +1,128 @@
+/* VOICE everyday local guide: warm, plain words, fast on a weak rural signal
+   IDEA a roadside tourist sign of the Itata valley: highway lettering, painted landscape, one clear arrow to WhatsApp
+   PICTURE the valley scene (hills, Laguna Avendaño, vineyard rows, pines) with the business's own subject on it
+   COLOUR white ground, lagoon blue leads, wine red accent for actions, WhatsApp green only on WhatsApp buttons; night = same valley under a dark sky
+   TYPE Overpass 800 for names and titles (highway-sign lettering), Overpass for text
+   LAYOUT scene band full width with the title in its sky; content in one column up to 760px for a business, a card grid up to 1120px for the guide; phone: title, scene, buttons */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0c1a22);--ink:light-dark(#13242e,#e8f1f2);--suave:light-dark(#4f6670,#a3b7be);--linea:light-dark(#dce6ea,#23363f);--panel:light-dark(#f3f8f9,#122630);
+--laguna:light-dark(#1b6f82,#6cc8da);--vino:light-dark(#8c1c3c,#f07b98);--vino-tx:light-dark(#ffffff,#1a0710);--wa:light-dark(#127a42,#3ccf7d);--wa-tx:light-dark(#ffffff,#04210f);
+--ok:light-dark(#127a42,#5fd896);--cerrado:light-dark(#9a3b16,#f2a07a);
+--cielo1:light-dark(#9fd5ea,#0b1d33);--cielo2:light-dark(#eaf6f3,#2a4763);--sol:light-dark(#f4b942,#efe6c2);
+--cerro3:light-dark(#bcd6a2,#2c4a4f);--cerro2:light-dark(#7fae5a,#22403a);--cerro1:light-dark(#5f8f3e,#1b3328);--pino:light-dark(#2f5a34,#0f2219);--pino-luz:light-dark(#46784a,#1a3428);
+--agua1:light-dark(#2f9bb5,#174f62);--agua2:light-dark(#1f7790,#0f3644);--brillo:light-dark(#c3eef6,#4f9fb2);--tierra:light-dark(#c98f4e,#5a4230);--fila:light-dark(#3f6a26,#0f2a1a);
+--acento:var(--vino);--fuente:Overpass,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--fuente);overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--laguna)}
+h1,h2,h3{font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,6vw,52px)}
+h2{font-size:clamp(24px,3.4vw,32px);margin-bottom:12px}
+h3{font-size:20px}
+p{margin:0 0 12px}
+.envoltura{max-width:1120px;margin:0 auto;padding-inline:max(16px,4vw)}
+.angosta{max-width:760px}
+.barra-sitio{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;justify-content:space-between;padding:10px max(16px,4vw);border-bottom:1px solid var(--linea)}
+.barra-sitio .marca{font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.barra-sitio nav{display:flex;flex-wrap:wrap;gap:4px 16px}
+.barra-sitio nav a{text-decoration:none;font-weight:600;padding:10px 0}
+.portada{position:relative;background:var(--cielo2)}
+.portada .escena{display:block;width:100%;height:clamp(220px,38vw,400px)}
+.portada .titulo{position:absolute;left:max(16px,4vw);top:clamp(16px,3vw,40px);max-width:min(560px,60%)}
+.portada .titulo p{font-size:18px;color:var(--ink);margin-top:10px}
+@media(max-width:600px){.portada .titulo{position:static;max-width:none;padding:18px 16px 6px;background:var(--bg)}.portada{background:var(--bg)}}
+.e-cielo1{stop-color:var(--cielo1)}.e-cielo2{stop-color:var(--cielo2)}.e-agua1{stop-color:var(--agua1)}.e-agua2{stop-color:var(--agua2)}
+.e-sol{fill:var(--sol)}.e-cerro3{fill:var(--cerro3)}.e-cerro2{fill:var(--cerro2)}.e-cerro1{fill:var(--cerro1)}.e-orilla{fill:var(--tierra)}
+.e-pino{fill:var(--pino)}.e-pino-luz{fill:var(--pino-luz)}.e-tronco{fill:#4a3424}
+.e-brillo{stroke:var(--brillo);stroke-width:3;stroke-linecap:round;opacity:.8}
+.e-fila{fill:none;stroke:var(--fila);stroke-width:5;stroke-dasharray:2 9;stroke-linecap:round}
+.e-sombra{fill:#000;opacity:.18}
+.e-prado{fill:var(--cerro1)}
+.e-muro{fill:#e9d9bd}.e-muro-sombra{fill:#c9b28c}.e-acento{fill:var(--acento)}.e-acento-luz{fill:#fff;opacity:.22}
+.e-ventana{fill:var(--sol)}.e-marco{stroke:#6b4b2e;stroke-width:3}.e-puerta{fill:#6b4b2e}.e-humo{fill:none;stroke:#fff;stroke-width:4;stroke-linecap:round;opacity:.7}
+.e-mesa{fill:#7a5534}.e-greda{fill:#b5502b}.e-greda-sombra{fill:#8d3a1d}.e-greda-borde{fill:#c9673f}.e-caldo{fill:#e7b04a}
+.e-barrica{fill:#9a6436}.e-barrica-sombra{fill:#764822}.e-aro{fill:none;stroke:#3b3b3b;stroke-width:5}.e-tapa{fill:#b57b48}.e-uva circle{fill:var(--acento)}.e-hoja{fill:#4f8a2f}
+.e-letrero{fill:var(--ink)}.e-toldo{fill:#fff}.e-rueda{fill:#222}.e-llanta{fill:#bbb}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 18px;border-radius:10px;font:700 17px/1.1 var(--fuente);text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--laguna);outline-offset:2px}
+.btn-wa{background:var(--wa);color:var(--wa-tx)}
+.btn-wa:hover{filter:brightness(1.08)}
+.btn-vino{background:var(--vino);color:var(--vino-tx)}
+.btn-borde{border-color:var(--linea);color:var(--ink);background:var(--bg)}
+.btn-borde:hover{border-color:var(--laguna)}
+.btn svg{width:22px;height:22px;flex:none;fill:currentColor}
+.estado{display:inline-block;font-weight:700;font-size:15px;white-space:nowrap}
+.estado.si{color:var(--ok)}.estado.no{color:var(--cerrado)}
+.ejemplo{display:inline-block;font-size:13px;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--panel);border:1px solid var(--linea);color:var(--suave)}
+.filtros{display:grid;gap:12px;padding-block:18px}
+.buscar{width:100%;font:16px/1.3 var(--fuente);padding:12px 14px;min-height:48px;border:2px solid var(--linea);border-radius:10px;background:var(--bg);color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:8px 14px;border-radius:99px;border:2px solid var(--linea);background:var(--bg);color:var(--ink);font:600 15px/1.2 var(--fuente);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--laguna);border-color:var(--laguna);color:var(--bg)}
+.cuenta{color:var(--suave);font-size:15px;margin:0}
+.tarjetas{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;padding-bottom:28px}
+.tarjeta{display:grid;gap:6px;align-content:start;padding:16px;border:1px solid var(--linea);border-radius:14px;text-decoration:none;color:var(--ink);background:var(--bg);border-top:6px solid var(--acento)}
+.tarjeta:hover{border-color:var(--laguna);border-top-color:var(--acento)}
+.tarjeta .cat{font-size:14px;color:var(--suave);font-weight:600}
+.tarjeta h3{font-size:22px}
+.tarjeta p{margin:0;color:var(--suave)}
+.tarjeta .pie{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin-top:4px}
+.vacio{padding:24px;border:2px dashed var(--linea);border-radius:14px;text-align:center;color:var(--suave)}
+.banda{padding-block:clamp(28px,4vw,56px)}
+.banda-panel{background:var(--panel);border-block:1px solid var(--linea)}
+.numeros{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:10px;margin:16px 0}
+.numero{padding:12px 14px;border-radius:12px;background:var(--bg);border:1px solid var(--linea)}
+.numero b{display:block;font-size:30px;font-weight:800;line-height:1.1;color:var(--vino)}
+.numero span{font-size:15px}
+.sumate{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:center}
+@media(max-width:760px){.sumate{grid-template-columns:minmax(0,1fr)}}
+.pie-sitio{padding:24px max(16px,4vw) 96px;border-top:1px solid var(--linea);color:var(--suave);font-size:15px}
+.pie-sitio p{max-width:760px}
+.negocio-cab{padding-block:18px 6px}
+.negocio-cab .lema{font-size:19px;margin:10px 0 6px}
+.acciones{display:flex;flex-wrap:wrap;gap:10px;padding-block:12px 4px}
+.acciones .btn{flex:1 1 150px}
+.seccion{padding-block:20px;border-bottom:1px solid var(--linea)}
+.items{list-style:none;margin:0;padding:0}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding:12px 0;border-top:1px solid var(--linea)}
+.item:first-child{border-top:0}
+.item .nom{font-weight:700;font-size:17px}
+.item .det{color:var(--suave);font-size:15px;grid-column:1}
+.item .precio{font-weight:800;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+.item .unidad{font-weight:400;color:var(--suave);font-size:14px}
+.cantidad{grid-column:2;display:flex;align-items:center;justify-content:flex-end;gap:6px}
+.cantidad button{width:44px;height:44px;border-radius:10px;border:2px solid var(--linea);background:var(--bg);color:var(--ink);font:800 22px/1 var(--fuente);cursor:pointer}
+.cantidad output{min-width:2ch;text-align:center;font-weight:800;font-variant-numeric:tabular-nums}
+.form{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.form .ancho{grid-column:1/-1}
+@media(max-width:520px){.form{grid-template-columns:minmax(0,1fr)}}
+.form label{display:grid;gap:4px;font-weight:600;font-size:15px}
+.form input,.form select,.form textarea{font:16px/1.3 var(--fuente);padding:10px 12px;min-height:48px;border:2px solid var(--linea);border-radius:10px;background:var(--bg);color:var(--ink);width:100%}
+.resumen{padding:12px 14px;border-radius:12px;background:var(--panel);border:1px solid var(--linea);font-variant-numeric:tabular-nums}
+.resumen b{font-size:20px}
+.horario{width:100%;border-collapse:collapse;font-size:16px}
+.horario td{padding:8px 0;border-top:1px solid var(--linea)}
+.horario td+td{text-align:right;white-space:nowrap}
+.horario tr.hoy td{font-weight:800}
+.pagos{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.pagos li{padding:6px 12px;border-radius:99px;background:var(--panel);border:1px solid var(--linea);font-size:15px}
+.galeria{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.galeria img{flex:none;width:min(80%,420px);aspect-ratio:4/3;object-fit:cover;border-radius:12px;scroll-snap-align:start}
+.carro{position:sticky;bottom:0;z-index:5;display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px max(16px,4vw) calc(10px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:2px solid var(--linea)}
+.carro[hidden]{display:none}
+.carro .total{font-weight:800;font-size:19px;white-space:nowrap}
+.planes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin:18px 0}
+.plan{display:grid;gap:8px;align-content:start;padding:18px;border-radius:14px;border:2px solid var(--linea);background:var(--bg)}
+.plan.recomendado{border-color:var(--vino)}
+.plan .precio-plan{font-size:32px;font-weight:800;line-height:1.1;white-space:nowrap}
+.plan .mes{font-size:16px;color:var(--suave);font-weight:600}
+.plan ul{margin:0;padding-left:20px}
+.nota{font-size:14px;color:var(--suave)}
+details{border:1px solid var(--linea);border-radius:12px;padding:12px 14px;margin:8px 0}
+summary{font-weight:700;cursor:pointer;min-height:28px}
+@media print{.barra-sitio,.carro,.acciones,.pie-sitio{display:none}}
+@media(prefers-reduced-motion:no-preference){.e-humo{animation:humo 4s ease-in-out infinite alternate}@keyframes humo{to{transform:translateY(-6px);opacity:.35}}}

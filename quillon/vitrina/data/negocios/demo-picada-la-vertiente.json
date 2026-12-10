@@ -1,0 +1,31 @@
+{
+  "demo": true,
+  "nombre": "Picada La Vertiente",
+  "categoria": "comida",
+  "lema": "Cocina casera: cazuela, porotos granados y empanadas de horno",
+  "descripcion": "Almuerzos caseros de martes a domingo. Empanadas de horno de barro todos los fines de semana. Pide por WhatsApp y retira sin esperar.",
+  "whatsapp": "demo",
+  "direccion": "Calle de ejemplo 123, centro",
+  "color": "#b5502b",
+  "destacado": true,
+  "pedido": { "despacho": "Despacho en Quillón urbano: $1.500. Pedidos de almuerzo hasta las 14:30." },
+  "horario": { "lun": "cerrado", "mar-vie": "12:30-16:00", "sab,dom": "12:30-17:00" },
+  "secciones": [
+    { "titulo": "Almuerzo", "items": [
+      { "nombre": "Cazuela de vacuno", "precio": 6500 },
+      { "nombre": "Porotos granados", "precio": 5500, "detalle": "En temporada" },
+      { "nombre": "Menú completo", "precio": 7500, "detalle": "Entrada, plato de fondo y postre" }
+    ]},
+    { "titulo": "Empanadas", "items": [
+      { "nombre": "Empanada de pino", "precio": 2200 },
+      { "nombre": "Empanada de queso", "precio": 1800 },
+      { "nombre": "Docena de pino", "precio": 24000 }
+    ]},
+    { "titulo": "Para tomar", "items": [
+      { "nombre": "Jugo natural", "precio": 2000 },
+      { "nombre": "Bebida 1,5 litros", "precio": 2500 }
+    ]}
+  ],
+  "pagos": ["Efectivo", "Transferencia", "Tarjeta"],
+  "actualizado": "10 de diciembre de 2026"
+}

@@ -1,0 +1,29 @@
+{
+  "demo": true,
+  "nombre": "Almacén Doña Rosa",
+  "categoria": "comercio",
+  "lema": "Pan amasado, abarrotes y verduras del día",
+  "descripcion": "Pan amasado recién salido a las 8:30 y a las 18:00. Huevos y queso de campo. Arma tu pedido aquí y te lo tenemos listo.",
+  "whatsapp": "demo",
+  "direccion": "Pasaje de ejemplo 45, centro",
+  "color": "#1f5f8b",
+  "pedido": { "despacho": "Despacho gratis en el centro por compras sobre $15.000." },
+  "horario": { "lun-sab": "08:30-13:30, 16:00-21:00", "dom": "09:00-14:00" },
+  "secciones": [
+    { "titulo": "Panadería", "items": [
+      { "nombre": "Pan amasado", "precio": 2400, "unidad": "kg" },
+      { "nombre": "Pan batido", "precio": 2200, "unidad": "kg" }
+    ]},
+    { "titulo": "Del campo", "items": [
+      { "nombre": "Huevos de campo", "precio": 4500, "unidad": "docena" },
+      { "nombre": "Queso fresco 500 g", "precio": 4800 },
+      { "nombre": "Tomates", "precio": 1800, "unidad": "kg" }
+    ]},
+    { "titulo": "Almacén", "items": [
+      { "nombre": "Bolsa de hielo 2 kg", "precio": 1500 },
+      { "nombre": "Carbón 2,5 kg", "precio": 4200 }
+    ]}
+  ],
+  "pagos": ["Efectivo", "Tarjeta", "Transferencia"],
+  "actualizado": "10 de diciembre de 2026"
+}

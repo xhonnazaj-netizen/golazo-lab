@@ -1,0 +1,21 @@
+{
+  "demo": true,
+  "nombre": "Electricidad y Gasfitería Molina",
+  "categoria": "servicios",
+  "lema": "Arreglos eléctricos y de gasfitería en Quillón y alrededores",
+  "descripcion": "Visitas a domicilio en Quillón urbano y sectores rurales cercanos. Presupuesto sin compromiso por WhatsApp: manda una foto del problema.",
+  "whatsapp": "demo",
+  "color": "#8a5a00",
+  "horario": { "lun-vie": "08:00-19:00", "sab": "09:00-14:00", "dom": "cerrado" },
+  "horarioNota": "Urgencias fuera de horario: escribir por WhatsApp.",
+  "secciones": [
+    { "titulo": "Valores de referencia", "nota": "Materiales aparte. Sectores rurales: recargo por traslado.", "items": [
+      { "nombre": "Visita y diagnóstico", "precio": 15000 },
+      { "nombre": "Cambio de enchufe o interruptor", "precio": 12000 },
+      { "nombre": "Instalación de lámpara", "precio": 15000 },
+      { "nombre": "Destape de cañería", "precio": null, "detalle": "Según el caso: manda una foto" }
+    ]}
+  ],
+  "pagos": ["Efectivo", "Transferencia"],
+  "actualizado": "10 de diciembre de 2026"
+}
