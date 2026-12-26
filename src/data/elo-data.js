@@ -1,7 +1,7 @@
 // Ratings snapshot written by model/train.py (Elo + form, and penaltyblog Dixon-Coles).
 // The app also loads the latest public/ratings.json when served over http(s).
 const RATINGS = {
- "updated": "2026-12-25T14:46Z",
+ "updated": "2026-12-26T14:10Z",
  "elo": {
   "r": {
    "Scotland": 1786,
