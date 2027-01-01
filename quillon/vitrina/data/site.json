@@ -34,16 +34,17 @@
       ]
     },
     {
-      "nombre": "Paquete digitalización",
-      "instalacion": 250000,
+      "nombre": "Paquete para fondos",
+      "instalacion": 350000,
       "mensual": 0,
       "desde": true,
-      "para": "Para negocios con un fondo de Sercotec, FOSIS o municipal para digitalizarse.",
+      "para": "Para negocios que postulan o ganaron el Kit Digital de Sercotec, Capital Semilla u otro fondo.",
       "incluye": [
-        "Página con pedidos o reservas y Google Maps",
-        "2 clases de 1 hora en tu negocio: WhatsApp Business, Google Maps y redes",
-        "6 meses de mantención incluidos",
-        "Cotización formal para tu postulación o rendición"
+        "Diagnóstico digital escrito de tu negocio",
+        "Página con pedidos o reservas, ficha de Google, fotos y afiches QR",
+        "Clases en tu negocio y manual de uso",
+        "12 meses de mantención incluidos",
+        "Cotización formal con los ítems que pide el fondo"
       ]
     }
   ],
@@ -52,7 +53,7 @@
     { "p": "¿Necesito saber de computación?", "r": "No. Me mandas por WhatsApp las fotos, los precios y el horario, y yo armo y mantengo la página." },
     { "p": "Ya tengo Facebook o Instagram. ¿Para qué quiero esto?", "r": "Sigue usándolos. La página junta en un solo enlace tus precios, horario, ubicación y WhatsApp, se abre rápido aunque haya poca señal y se ve sin tener cuenta. Pon el enlace en tu Instagram y en tu ficha de Google Maps." },
     { "p": "¿Cómo me llegan los pedidos o reservas?", "r": "Directo a tu WhatsApp, con el detalle y el total ya escritos. No cobro comisión por venta." },
-    { "p": "¿Puedo pagarlo con un fondo de Sercotec u otro programa?", "r": "Si te ganaste un fondo de digitalización (por ejemplo el Kit Digital de Sercotec) o un fondo municipal, revisamos juntos si las bases aceptan este gasto y te hago la cotización que pidan." },
+    { "p": "¿Puedo pagarlo con un fondo de Sercotec u otro programa?", "r": "Si el fondo lo permite, sí. El Kit Digital de Sercotec, por ejemplo, financia sitio web, dominio, marketing digital y capacitación. Primero tu negocio tiene que postular y ganar, y antes de postular hay que aprobar los cursos gratuitos de Ruta Digital. Te acompaño gratis con los cursos y la postulación y te hago la cotización para tu proyecto. Quién gana lo decide Sercotec, no yo." },
     { "p": "¿Qué pasa si dejo de pagar?", "r": "Tu página sale de la guía. Tus fotos y textos son tuyos y te los entrego." }
   ]
 }

@@ -23,7 +23,7 @@ Each business gets:
 |---|---|---|
 | Vitrina | $39.990 | $9.990 |
 | Vitrina with orders or bookings | $69.990 | $14.990 |
-| Digitalization package, for businesses holding a Sercotec, FOSIS or municipal grant | from $250.000, one payment | (6 months included) |
+| Grant packages for businesses that win Sercotec Kit Digital ($600.000 or $1.200.000 net) or Capital Semilla/Abeja ($350.000). See [FONDOS.md](FONDOS.md) | one payment | (12 months of updates included) |
 
 **The product is already built.** It's in `quillon/vitrina/`, with five clearly marked example businesses you can show on your phone from day one. Hosting costs $0. The only fixed cost is a .cl domain, about US$11.5 a year.
 
@@ -47,7 +47,7 @@ Each business gets:
 | Wildfires | 2012 (over 10,000 ha, about 100 homes), Dec 2021 (about 2,100 ha), Feb 2023 (evacuations), Jan 2024, and Jan 2026 "Monte Negro" (600 to 1,500 ha, dozens of homes) | El Dínamo; BioBioChile; CONAF via Radio Agricultura |
 | Internet | Rural sectors are still in SUBTEL fibre and "última milla" programs, so many visitors have a weak signal. Pages must be light | SUBTEL Ñuble reports 2022 and 2026 |
 | Small-business websites | Only 23.1% of Chilean pymes have a website (national figure) | Cámara de Comercio de Santiago 2024, via press |
-| Money for digitalization | Sercotec Kit Digital: about $1.2M per business (2026 call, Ñuble included). "Digitaliza tu Almacén": $3M per corner shop (2026 rules) | T13 Jun 2026; Sercotec bases; ChileAtiende |
+| Money for digitalization | Sercotec Kit Digital Ñuble 2026: $1.200.000 net per business, about 30 winners in the whole region; pays for website, domain, digital marketing and training. "Digitaliza tu Almacén": $3M per corner shop (2026 rules). Details in [FONDOS.md](FONDOS.md) | Sercotec Ñuble 2026 bases (read in full); Resolución 10.861 |
 | Football | Asociación de Fútbol de Quillón exists and receives about $20M CLP a year from the municipality for referees | Municipal grant records (portalchile) |
 
 **What this adds up to:** a small rural town with one strong season (summer at the lagoon), many tiny businesses with no web presence, visitors on a weak signal who decide by WhatsApp, and public grant money earmarked for exactly this kind of digital service.
@@ -101,8 +101,8 @@ Each business gets:
 | Paying clients | 8 | 25 |
 | Monthly fees | about 90,000 | about 300,000 |
 | Set-ups that month | about 90,000 (2) | about 150,000 (3) |
-| Grant packages, spread over the year | 0 | about 40,000 (2 a year at about 250,000) |
-| **Total per month, before tax** | **about 180,000** | **about 490,000** |
+| Grant packages, spread over the year | 0 | about 100,000 (2 a year at about 600,000) |
+| **Total per month, before tax** | **about 180,000** | **about 550,000** |
 
 Tax: in 2026, 15.25% is withheld from each boleta de honorarios (SII, Dec 2025 note). Media report 16% for 2027 **(verify)**. When the client is a company, it withholds the tax for you. When it's a person, you settle the tax in April's annual return (Operación Renta).
 
@@ -136,7 +136,7 @@ Tax: in 2026, 15.25% is withheld from each boleta de honorarios (SII, Dec 2025 n
 - [ ] Visit 10 businesses a day in the centre and on the lagoon road, priority A first. Show the demo on your phone and ask the 3 questions in the kit. Write down what they say. Don't push a sale.
 - [ ] Offer **3 free pilot pages** to owners who like the demo, in exchange for permission to show them. Build them from what they give you. You now have real examples.
 - [ ] Visit the Municipalidad (Fomento Productivo, the tourism office) and the president of the Cámara de Turismo. Offer a free listing in the guide for every cabaña. **Never present the guide as municipal.** The footer says it's independent.
-- [ ] Visit Sercotec's Centro de Negocios in Chillán. Ask which Quillón businesses won Kit Digital or Digitaliza tu Almacén, how those businesses pay suppliers, and how to be listed as a local supplier.
+- [ ] Call or visit Punto Mipe Sercotec (Sargento Aldea 615, Chillán) with the questions in [FONDOS.md](FONDOS.md). Sercotec doesn't publish winner lists, so the way in is to prepare businesses **before** they apply.
 
 ### Phase 2: once you can issue boletas (sell)
 
@@ -154,7 +154,7 @@ Tax: in 2026, 15.25% is withheld from each boleta de honorarios (SII, Dec 2025 n
 
 ### Phase 4: months 4 to 12 (grow)
 
-- [ ] When Kit Digital opens (around June), contact the businesses that apply. Offer the digitalization package and give them a formal quote for their work plan.
+- [ ] From February, sign up formal businesses for Kit Digital, run the weekly "Club Ruta Digital" so owners pass the 9 courses, and give each a quote before the call opens (around June). Follow the calendar in [FONDOS.md](FONDOS.md).
 - [ ] Apply for your own Capital Semilla (April–May).
 - [ ] Optional: build a free fixtures-and-tables page for the Asociación de Fútbol de Quillón with your Golazo skills. It gets you to know the clubs, whose sponsors are your future clients.
 - [ ] Raise the price 20% for new clients once you have 15.
@@ -171,7 +171,7 @@ Tax: in 2026, 15.25% is withheld from each boleta de honorarios (SII, Dec 2025 n
 
 - The official Censo 2024 figure for Quillón (censo2024.ine.gob.cl).
 - Quillón's PLADECO (ask the Municipalidad). It lists the commune's own priorities.
-- The supplier rules in the Kit Digital 2026 Ñuble bases (sercotec.cl).
+- Whether the Kit Digital operator accepts a boleta de honorarios for website work, and the 2027 dates: ask Punto Mipe (questions in [FONDOS.md](FONDOS.md)).
 - How many Quillón businesses lack a website: your Google Maps census in Phase 0 answers this.
 - Whether you can work while your residency is processed (section 6, step 2).
 

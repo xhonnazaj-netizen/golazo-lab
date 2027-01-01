@@ -119,7 +119,7 @@ p{margin:0 0 12px}
 .plan{display:grid;gap:8px;align-content:start;padding:18px;border-radius:14px;border:2px solid var(--linea);background:var(--bg)}
 .plan.recomendado{border-color:var(--vino)}
 .plan .precio-plan{font-size:32px;font-weight:800;line-height:1.1;white-space:nowrap}
-.plan .mes{font-size:16px;color:var(--suave);font-weight:600}
+.plan .mes{font-size:16px;color:var(--suave);font-weight:600;white-space:nowrap}
 .plan ul{margin:0;padding-left:20px}
 .nota{font-size:14px;color:var(--suave)}
 details{border:1px solid var(--linea);border-radius:12px;padding:12px 14px;margin:8px 0}

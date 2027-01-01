@@ -38,7 +38,7 @@ Write the answers in `prospectos.csv` (column `notas`). After 30 visits, these a
 
 | They say | You answer |
 |---|---|
-| "No tengo plata." | *"Parte en $39.990 y después $9.990 al mes, menos que una carga de gas. Si no le sirve, lo deja cuando quiera."* If they won a Sercotec or municipal grant: *"Eso se puede pagar con su fondo de digitalización. Revisamos juntos las bases."* |
+| "No tengo plata." | *"Parte en $39.990 y después $9.990 al mes, menos que una carga de gas. Si no le sirve, lo deja cuando quiera."* If they have inicio de actividades: *"Sercotec abre cada año el Kit Digital, $1.200.000 para esto. Le ayudo gratis a postular."* Then use [guia-postulacion.md](guia-postulacion.md). |
 | "Ya tengo Facebook." | *"Siga usándolo. La página no lo reemplaza: junta en un enlace sus precios, horario, ubicación y WhatsApp, y se abre rápido aunque haya poca señal. Ese enlace lo pone en su Facebook y en Google Maps."* |
 | "Mi sobrino me lo hace." | *"¡Bien! La diferencia es que yo lo mantengo todos los meses: cuando cambian los precios me manda un WhatsApp y lo cambio el mismo día. Y sale en la guía."* |
 | "No sé de computación." | *"No necesita. Usted me manda fotos y precios por WhatsApp y yo hago todo."* |
